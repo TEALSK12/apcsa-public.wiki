@@ -6,7 +6,7 @@
 3. Fix anything else that's easy, like globs of carriage returns
 
 ## Pandoc
-- [Pandoc Conversion Notes][Pandoc Conversion]
+- [[Pandoc Conversion]]
 - [Pandoc Home Page](http://pandoc.org/)
 - [Install Pandoc](http://pandoc.org/installing.html)
 - [Pandoc Manual](http://pandoc.org/MANUAL.html)
