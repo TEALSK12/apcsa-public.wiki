@@ -21,6 +21,7 @@
 6. After creating an organization, you will see the organization as one of the options under your account name on the upper right.
 
 ### Linking GitBook Organizaion to GitHub Organization
+0. [GitBook instructions for individual accounts without an Organization](https://help.gitbook.com/github/can-i-host-on-github.html)
 1. Link GitBook account to GitHub account with admin access to the GitHub Organization.  This required inviting TEALS-IntroCS GitHub as a member with admin access to the TEALSK12 GitHub organization.  The TEALS-IntroCS GitHub was already linked to the TEALS-IntroCS GitBook.
 2. Install the integration in the GitBook organization with the GitHub organization TEALSK12.  Log into the GitBook account with access to the GitBook Organization.  Under "Account Settings".  Select the TEALSK12 organization.  Select "GitHub" on the right menu.  Click "Integration" and select the Organization and click Install Iteration.
 
