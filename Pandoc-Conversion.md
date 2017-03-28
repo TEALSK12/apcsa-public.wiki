@@ -1,3 +1,10 @@
+Pandoc Links
+------------
+- [Pandoc Home Page](http://pandoc.org/)
+- [Install Pandoc](http://pandoc.org/installing.html)
+- [Pandoc Manual](http://pandoc.org/MANUAL.html)
+
+
 Preparation
 -----------
 Prior to conversion ensure the following in the source Word document:
@@ -8,9 +15,9 @@ Prior to conversion ensure the following in the source Word document:
 Conversion Command Line
 -----------------------
 The following command converts a Word document to Markdown:
-```
-pandoc -t markdown_github --extract-media=. -o Lesson-303.md Lesson-303.docx
-```
+
+    pandoc -t markdown_github --extract-media=. -o Lesson-303.md Lesson-303.docx
+
 - `-t markdown_github` — Select GitHub-flavored Markdown for the target type
 - `--extract-media=.` — All extracted images will be stored in `./media/...`.
 - `-o Lesson-303.md` — Name of target file
