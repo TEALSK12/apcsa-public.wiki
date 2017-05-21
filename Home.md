@@ -1,4 +1,13 @@
-* [[GitBook]] — The service we use to host the final readable product
-* [[Grip]] — A live local renderer for GitHub Markdown documentation
-* [[Pandoc]] — A document conversion tool used to convert Word to Markdown  
-* [[Word Conversion]] — Converting original Word docs to Markdown  
+Welcome to the AP CS A Wiki
+----------------------------------------------------------------------------------------------------
+
+This wiki is shared by students and instructors of the TEALS AP Computer Science A curriculum. Feel
+free to add content as you see fit.
+
+
+Any questions? Contact [Steve Hollasch] or [Kenney Chan].
+
+
+
+[Steve Hollasch]: mailto:steve@hollasch.net
+[Kenney Chan]:    mailto:kencha@microsoft.com
